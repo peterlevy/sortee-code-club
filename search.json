@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "SORTEE Code Club",
+    "section": "",
+    "text": "Some text goes here"
+  },
+  {
+    "objectID": "index.html#sortee-code-club",
+    "href": "index.html#sortee-code-club",
+    "title": "SORTEE Code Club",
+    "section": "",
+    "text": "Some text goes here"
+  },
+  {
+    "objectID": "index.html#smething-else",
+    "href": "index.html#smething-else",
+    "title": "SORTEE Code Club",
+    "section": "Smething Else",
+    "text": "Smething Else\nSome more text goes here"
+  }
+]
